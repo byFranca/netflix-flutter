@@ -1,1 +1,3 @@
-# netflix-flutter
+# app_netflix
+
+A new Flutter project.
